@@ -12,9 +12,9 @@ Desenvolvo ferramentas web com JavaScript, HTML, CSS e Node.js, em Maringá, Par
 
 ## Outros projetos
 
-**[Clima Atlas](https://github.com/Zulaoh/clima-atlas)** encontra as melhores janelas da semana para caminhar, pedalar ou fazer piquenique, com previsão da Open-Meteo e critérios que explicam cada recomendação. JavaScript e Node.js.
+**[Clima Atlas](https://github.com/Zulaoh/clima-atlas)** encontra as melhores janelas da semana para caminhar, pedalar ou fazer piquenique, com previsão da Open-Meteo e critérios que explicam cada recomendação. JavaScript e Node.js. [Ver a previsão](https://zulaoh.github.io/clima-atlas/)
 
-**[Clarity CSV Analytics](https://github.com/Zulaoh/clarity-csv-analytics)** abre um CSV no navegador e mostra gráficos, qualidade dos dados e uma tabela pesquisável, sem enviar o arquivo. JavaScript e SVG.
+**[Clarity CSV Analytics](https://github.com/Zulaoh/clarity-csv-analytics)** abre um CSV no navegador e mostra gráficos, qualidade dos dados e uma tabela pesquisável, sem enviar o arquivo. JavaScript e SVG. [Abrir um CSV](https://zulaoh.github.io/clarity-csv-analytics/)
 
 **[21 Dias Sem Celular](https://github.com/Zulaoh/21-dias-sem-celular)** é um planner diário com o progresso salvo no navegador. HTML, CSS e JavaScript. [Usar o planner](https://zulaoh.github.io/21-dias-sem-celular/)
 
