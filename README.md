@@ -8,11 +8,11 @@ Faço ferramentas web com JavaScript, HTML, CSS e Node.js, em Maringá, Paraná.
 
 **Um diff de texto para screenshots.** Quando um aviso novo empurra a página para baixo, o diff de pixels marca tudo como alterado. O FrameLedger alinha as linhas primeiro e lista o que foi adicionado, removido, movido ou recolorido. 
 
-- Revisa as falhas visuais do Playwright e atualiza as referências uma a uma.
+- Revisa as falhas visuais do Playwright: uma decisão vale para todas as telas que mudaram do mesmo jeito.
 - Gera um [relatório interativo em um único arquivo HTML](https://zulaoh.github.io/frameledger/docs/report.html), que abre sem instalar nada.
 - Tem uma [GitHub Action](https://github.com/Zulaoh/frameledger#on-pull-requests) que comenta no pull request o que mudou.
 
-JavaScript sem framework, uma dependência em produção, testes no Chromium, Firefox e WebKit. [Abrir a demonstração](https://zulaoh.github.io/frameledger/) ou [ver o código](https://github.com/Zulaoh/frameledger)
+JavaScript sem framework, duas dependências em produção, testes no Chromium, Firefox e WebKit. [Abrir a demonstração](https://zulaoh.github.io/frameledger/) ou [ver o código](https://github.com/Zulaoh/frameledger)
 
 ## Outros projetos
 
