@@ -18,13 +18,13 @@ JavaScript sem framework, uma dependência em produção, testes no Chromium, Fi
 
 | | |
 | --- | --- |
-| [![Clima Atlas mostrando a melhor janela da semana](https://raw.githubusercontent.com/Zulaoh/clima-atlas/main/docs/desktop.png)](https://zulaoh.github.io/clima-atlas/) | **[Clima Atlas](https://github.com/Zulaoh/clima-atlas)** responde qual é a melhor hora da semana para correr, caminhar ou pedalar na sua cidade, e explica a nota de cada horário. [Abrir](https://zulaoh.github.io/clima-atlas/) |
-| [![Clarity comparando itens de estoque ao mínimo](https://raw.githubusercontent.com/Zulaoh/clarity-csv-analytics/main/docs/desktop.png)](https://zulaoh.github.io/clarity-csv-analytics/) | **[Clarity](https://github.com/Zulaoh/clarity-csv-analytics)** lê um CSV de estoque no navegador e mostra o que está abaixo do mínimo, em qual depósito e quanto custa repor. O arquivo não sai do computador. [Abrir](https://zulaoh.github.io/clarity-csv-analytics/) |
-| [![O dia 12 do diário de 21 dias](https://raw.githubusercontent.com/Zulaoh/21-dias-sem-celular/main/docs/desktop.png)](https://zulaoh.github.io/21-dias-sem-celular/) | **[21 Dias Sem Celular](https://github.com/Zulaoh/21-dias-sem-celular)** é um diário para reduzir o tempo de tela, com os registros guardados só no navegador. [Abrir](https://zulaoh.github.io/21-dias-sem-celular/) |
+| [![Conferência de recebimento no Clarity, com pedido e quantidade recebida lado a lado](https://raw.githubusercontent.com/Zulaoh/clarity-csv-analytics/main/docs/conferencia.png)](https://zulaoh.github.io/clarity-csv-analytics/) | **[Clarity Recebimento](https://github.com/Zulaoh/clarity-csv-analytics)** compara o que foi pedido ao fornecedor com o que chegou ao depósito, aponta faltas, sobras e possíveis trocas, e guarda quem decidiu o quê. Servidor em Node.js com SQLite. [Ver como funciona](https://zulaoh.github.io/clarity-csv-analytics/) |
+| [![Clima Atlas sugerindo o horário de saída entre duas cidades](https://raw.githubusercontent.com/Zulaoh/clima-atlas/main/docs/entrega.png)](https://zulaoh.github.io/clima-atlas/) | **[Clima Atlas](https://github.com/Zulaoh/clima-atlas)** compara a previsão na carga e na descarga entre duas cidades e sugere o horário com menos alertas. Também escolhe a melhor hora da semana para atividades ao ar livre. [Abrir](https://zulaoh.github.io/clima-atlas/) |
+| [![O dia 12 do diário de 21 dias](https://raw.githubusercontent.com/Zulaoh/21-dias-sem-celular/main/docs/desktop.png)](https://zulaoh.github.io/21-dias-sem-celular/) | **[21 Dias Sem Celular](https://github.com/Zulaoh/21-dias-sem-celular)** é um estudo de desenvolvimento web e de hábitos: um diário que funciona sem internet e também sai impresso em papel. [Abrir](https://zulaoh.github.io/21-dias-sem-celular/) |
 
 ## Sobre mim
 
-Estou em transição de carreira para desenvolvimento web. Também estudo marketing digital e design de minivídeos.
+Trabalho com logística e estou em transição de carreira para desenvolvimento web. O Clarity e o Clima Atlas partem de problemas dessa rotina. Também estudo marketing digital e design de minivídeos.
 
 Encontrou um problema em algum projeto? Uma issue com o passo a passo já ajuda muito.
 
